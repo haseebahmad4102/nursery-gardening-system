@@ -1,0 +1,29 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment & local config overrides
+.env
+.env.*
+config.local.php
+
+# Logs & caches
+*.log
+*.cache
+/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*~
+
+# Build / archive artifacts
+*.zip
+*.tar.gz
